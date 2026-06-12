@@ -17,7 +17,7 @@ export const config = getDefaultConfig({
     optimism,
     arbitrum,
     base,
-    ...(import.meta.env.VITE_ENABLE_TESTNETS === 'true' ? [sepolia] : []),
+    sepolia,
   ],
   ssr: false,
 });

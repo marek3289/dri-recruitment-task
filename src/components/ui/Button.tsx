@@ -1,17 +1,16 @@
-import React from 'react';
+import React, { type PropsWithChildren, type ReactNode } from 'react';
 import { motion } from 'framer-motion';
 
-type ButtonProps = {
-  children: React.ReactNode;
+type ButtonProps = PropsWithChildren<{
   onClick?: () => void;
   variant?: 'primary' | 'secondary' | 'outline' | 'danger';
   size?: 'sm' | 'md' | 'lg';
   fullWidth?: boolean;
   disabled?: boolean;
   type?: 'button' | 'submit' | 'reset';
-  icon?: React.ReactNode;
-  className?: string; // ✅ Add support
-};
+  icon?: ReactNode;
+  className?: string;
+}>;
 
 export function Button({
   children,

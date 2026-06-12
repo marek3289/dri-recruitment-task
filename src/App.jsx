@@ -14,6 +14,8 @@ import Browse from './pages/Browse';
 import Admin from './pages/Admin';
 import User from './pages/User';
 import PropertyDetail from './pages/PropertyDetail';
+import Properties from './pages/Properties';
+import Web3Properties from './pages/Web3Properties';
 
 const client = new QueryClient();
 
@@ -29,6 +31,8 @@ function App() {
                   <Route path="/home" element={<Home />} />
                   <Route path="/about" element={<About />} />
                   <Route path="/browse" element={<Browse />} />
+                  <Route path="/properties" element={<Properties />} />
+                  <Route path="/web3" element={<Web3Properties />} />
                   <Route path="/admin" element={<Admin />} />
                   <Route path="/user" element={<User />} />
                   <Route path="/property/:id" element={<PropertyDetail />} />

@@ -5,6 +5,8 @@ import {
   HomeIcon,
   SearchIcon,
   LayoutDashboardIcon,
+  BuildingIcon,
+  BoxesIcon,
   MenuIcon,
   XIcon
 } from 'lucide-react';
@@ -23,7 +25,9 @@ export function Navbar() {
 
   const navLinks = [
     { name: 'Home', path: '/', icon: <HomeIcon size={16} /> },
-    { name: 'Browse', path: '/browse', icon: <SearchIcon size={16} /> }
+    { name: 'Browse', path: '/browse', icon: <SearchIcon size={16} /> },
+    { name: 'Properties', path: '/properties', icon: <BuildingIcon size={16} /> },
+    { name: 'Web3', path: '/web3', icon: <BoxesIcon size={16} /> }
   ];
 
   if (isConnected) {

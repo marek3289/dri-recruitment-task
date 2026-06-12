@@ -1,6 +1,8 @@
 const express = require('express');
 const path = require('path');
 
+require('dotenv').config({ path: path.join(__dirname, '.env') });
+
 const app = express();
 
 // Connect Database
@@ -14,6 +16,8 @@ app.use('/api/users', require('./server/routes/api/users'));
 app.use('/api/auth', require('./server/routes/api/auth'));
 app.use('/api/profile', require('./server/routes/api/profile'));
 app.use('/api/posts', require('./server/routes/api/posts'));
+app.use('/api/properties', require('./server/routes/api/properties'));
+app.use('/api/contract', require('./server/routes/api/contract'));
 
 // Serve static assets in production
 if (process.env.NODE_ENV === 'production') {
